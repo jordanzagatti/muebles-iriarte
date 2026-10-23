@@ -19,7 +19,7 @@
     <meta name="author" content="Muebles Iriarte" />
     <link rel="canonical" href="https://www.mesasysillasparabar.com.ar/" />
     <link rel="icon" href="assets/imagenes-muebles-iriarte.png" type="image/png" />
-    <meta name="theme-color" content="#c4ab68" />
+    <meta name="theme-color" content="#1c1712" />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />
@@ -46,7 +46,16 @@
       content="https://www.mesasysillasparabar.com.ar/assets/mesa-juego-bar.jpg"
     />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
 
     <script type="application/ld+json">
       {
@@ -78,116 +87,188 @@
   </head>
   <body>
     <a class="skip-link" href="#contenido-principal">Ir al contenido</a>
+    <div id="inicio" class="page-top" aria-hidden="true"></div>
 
-    <header class="site-header" id="inicio">
-      <div class="container header-inner">
-        <a class="brand" href="#inicio" aria-label="Muebles Iriarte — inicio">
-          <img
-            class="brand-logo"
-            src="assets/imagenes-muebles-iriarte.png"
-            alt="Muebles Iriarte — mesas y sillas para bar"
-            width="402"
-            height="114"
-          />
-        </a>
-        <button
-          type="button"
-          class="nav-toggle"
-          aria-expanded="false"
-          aria-controls="site-nav"
-          aria-label="Abrir menú"
-        >
-          <span class="nav-toggle-bar" aria-hidden="true"></span>
-          <span class="nav-toggle-bar" aria-hidden="true"></span>
-          <span class="nav-toggle-bar" aria-hidden="true"></span>
-        </button>
-        <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
-          <a href="#nosotros">Nosotros</a>
-          <a href="#productos">Productos</a>
-          <a href="#galeria">Galería</a>
-          <a href="#clientes">Clientes</a>
-          <a href="#instagram">Instagram</a>
-          <a href="#ubicacion">Ubicación</a>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <p class="topbar-note">
+          Fábrica de mesas y sillas para bares y restaurantes · San Fernando
+        </p>
+        <div class="topbar-links">
+          <a href="tel:+541147458407">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            4745-8407
+          </a>
           <a
-            class="btn btn-primary"
-            href="http://sillasymesasfabrica.com.ar/"
+            href="https://www.instagram.com/muebles_mi/"
             target="_blank"
             rel="noopener noreferrer"
-            >Compras con tarjeta</a
           >
-        </nav>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            @muebles_mi
+          </a>
+        </div>
       </div>
-      <p class="tagline-bar">
-        Fábrica de mesas y sillas para bares y restaurantes · San Fernando
-      </p>
+    </div>
+
+    <header class="site-header">
+      <div class="header-main">
+        <div class="container header-inner">
+          <a class="brand" href="#inicio" aria-label="Muebles Iriarte — inicio">
+            <img
+              class="brand-logo"
+              src="assets/imagenes-muebles-iriarte.png"
+              alt="Muebles Iriarte — mesas y sillas para bar"
+              width="402"
+              height="114"
+            />
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Abrir menú"
+          >
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+          </button>
+          <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+            <a href="#nosotros">Nosotros</a>
+            <a href="#productos">Productos</a>
+            <a href="#galeria">Galería</a>
+            <a href="#clientes">Clientes</a>
+            <a href="#instagram">Instagram</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a
+              class="btn btn-cta"
+              href="http://sillasymesasfabrica.com.ar/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Compras con tarjeta</a
+            >
+          </nav>
+        </div>
+      </div>
     </header>
 
     <main id="contenido-principal">
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero-grid">
-          <div>
-            <span class="eyebrow">Gran Buenos Aires</span>
-            <h1 id="hero-title">Mesas, sillas y taburetes para bares, restaurantes y hogares</h1>
+          <div class="hero-copy">
+            <span class="eyebrow">San Fernando · Desde 1950</span>
+            <h1 id="hero-title">
+              Mesas, sillas y taburetes para
+              <em>bares, restaurantes</em> y hogares
+            </h1>
             <p class="hero-lead">
-              Bienvenidos a Muebles Iriarte. Una empresa con más de 70 años en la
-              industria de la madera, atendida hoy por la tercera generación de
-              quienes fueron sus fundadores: desde un aserradero en la década del 30
-              hasta la especialización en mobiliario gastronómico y para el hogar.
+              Una empresa con más de 70 años en la industria de la madera, hoy en
+              manos de la tercera generación. Del aserradero de los años 30 a la
+              especialización en mobiliario gastronómico y para el hogar.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#galeria">Ver modelos</a>
-              <a class="btn btn-secondary" href="tel:+541147458407">4745-8407</a>
+              <a class="btn btn-gold" href="#galeria">
+                Ver modelos
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a class="btn btn-outline-light" href="tel:+541147458407">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                4745-8407
+              </a>
             </div>
-            <div class="hero-pills" aria-label="Información comercial">
+            <div class="hero-pills">
               <span class="pill">Mayor y menor</span>
               <span class="pill">Cuotas con tarjeta</span>
               <span class="pill">Flete a convenir</span>
             </div>
+            <dl class="hero-stats">
+              <div>
+                <dt>Años de oficio</dt>
+                <dd>70+</dd>
+              </div>
+              <div>
+                <dt>Generación</dt>
+                <dd>3ª</dd>
+              </div>
+              <div>
+                <dt>Fabricación</dt>
+                <dd>Propia</dd>
+              </div>
+            </dl>
           </div>
           <div class="hero-visual">
-            <img
-              src="assets/mesa-juego-bar.jpg"
-              alt="Juego de mesas y sillas para bar — Muebles Iriarte"
-              width="800"
-              height="600"
-              fetchpriority="high"
-            />
+            <figure class="hero-media">
+              <img
+                src="assets/mesa-juego-bar.jpg"
+                alt="Juego de mesas y sillas para bar — Muebles Iriarte"
+                width="800"
+                height="600"
+                fetchpriority="high"
+              />
+            </figure>
+            <div class="hero-badge">
+              <span class="hero-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span>
+                <strong>Ensamble reforzado</strong>
+                Escuadras metálicas y bulones pasantes
+              </span>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section section-muted" id="nosotros" aria-labelledby="nosotros-title">
+      <section class="section" id="nosotros" aria-labelledby="nosotros-title">
         <div class="container">
-          <div class="section-head">
-            <h2 id="nosotros-title">Nuestra fábrica</h2>
+          <div class="section-head section-head-split" data-reveal>
+            <div>
+              <span class="eyebrow">Nosotros</span>
+              <h2 id="nosotros-title">Nuestra fábrica</h2>
+            </div>
             <p>
-              Desde la década del 50 fabricamos una amplia línea de muebles y, desde el
-              comienzo de este siglo, nos especializamos en mesas, sillas y taburetes
-              para bares, restaurantes, comedores y hogares.
+              Desde la década del 50 fabricamos una amplia línea de muebles y,
+              desde el comienzo de este siglo, nos especializamos en mesas, sillas
+              y taburetes para bares, restaurantes, comedores y hogares.
             </p>
           </div>
+
           <div class="pillars">
-            <article class="pillar">
+            <article class="pillar" data-reveal>
+              <span class="pillar-num" aria-hidden="true">01</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
               <h3>Tradición familiar</h3>
               <p>Tercera generación al frente de la fábrica en San Fernando.</p>
             </article>
-            <article class="pillar">
+            <article class="pillar" data-reveal>
+              <span class="pillar-num" aria-hidden="true">02</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
               <h3>Productos confiables</h3>
               <p>
                 Ensamble con escuadras metálicas y bulones pasantes para mayor
                 fortaleza y durabilidad.
               </p>
             </article>
-            <article class="pillar">
+            <article class="pillar" data-reveal>
+              <span class="pillar-num" aria-hidden="true">03</span>
+              <span class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+              </span>
               <h3>Terminaciones</h3>
               <p>
-                Lustrados y laqueados con poliuretano. Consultá colores y medidas en
-                la galería.
+                Lustrados y laqueados con poliuretano. Consultá colores y medidas
+                en la galería.
               </p>
             </article>
           </div>
+
           <div class="about-grid">
-            <div class="about-photos">
+            <div class="about-photos" data-reveal>
               <img
                 src="assets/imagenes-historia-1.jpg"
                 alt="Muebles Iriarte — primera generación"
@@ -203,58 +284,98 @@
                 alt="Muebles Iriarte — planta de fabricación"
                 loading="lazy"
               />
+              <div class="about-tile" aria-hidden="true">
+                <span class="about-tile-label">Desde</span>
+                <strong>1950</strong>
+                <span class="about-tile-note">Tercera generación</span>
+              </div>
             </div>
-            <div class="about-copy">
+            <div class="about-copy" data-reveal>
+              <span class="eyebrow">Desde 1950</span>
+              <h3>Oficio que se hereda</h3>
               <p>
                 Cada mesa, silla y taburete está pensado para el uso diario de un
-                local gastronómico o un comedor en casa, con la solidez que caracteriza
-                a nuestra producción.
+                local gastronómico o un comedor en casa, con la solidez que
+                caracteriza a nuestra producción.
               </p>
               <p>
                 En la galería encontrás los modelos de mesas, sillas, taburetes y
-                comedores que fabricamos habitualmente, con sus medidas de referencia.
+                comedores que fabricamos habitualmente, con sus medidas de
+                referencia.
               </p>
+              <a class="link-arrow" href="#galeria">
+                Ver la galería de modelos
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="productos" aria-labelledby="productos-title">
+      <section class="section section-muted" id="productos" aria-labelledby="productos-title">
         <div class="container">
-          <div class="section-head">
-            <h2 id="productos-title">Productos</h2>
+          <div class="section-head section-head-split" data-reveal>
+            <div>
+              <span class="eyebrow">Líneas de fábrica</span>
+              <h2 id="productos-title">Productos</h2>
+            </div>
             <p>
               Las mismas líneas que siempre fabricamos: mesas, sillas, taburetes y
               comedores. Elegí una categoría para ver la galería.
             </p>
           </div>
+
           <div class="category-grid">
-            <a class="category-card" href="#galeria" data-galeria-filter="mesas">
+            <a class="category-card" href="#galeria" data-galeria-filter="mesas" data-reveal>
               <img
                 src="assets/mesa-juego-bar.jpg"
                 alt="Mesas para bares y restaurantes"
                 loading="lazy"
               />
-              <h3>Mesas</h3>
+              <span class="category-body">
+                <span class="category-name">Mesas</span>
+                <span class="category-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </span>
+              </span>
             </a>
-            <a class="category-card" href="#galeria" data-galeria-filter="sillas">
+            <a class="category-card" href="#galeria" data-galeria-filter="sillas" data-reveal>
               <img src="assets/silla-4.jpg" alt="Sillas para bares y restaurantes" loading="lazy" />
-              <h3>Sillas</h3>
+              <span class="category-body">
+                <span class="category-name">Sillas</span>
+                <span class="category-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </span>
+              </span>
             </a>
-            <a class="category-card" href="#galeria" data-galeria-filter="taburetes">
+            <a class="category-card" href="#galeria" data-galeria-filter="taburetes" data-reveal>
               <img src="assets/taburete-respaldo.jpg" alt="Taburetes para bar" loading="lazy" />
-              <h3>Taburetes</h3>
+              <span class="category-body">
+                <span class="category-name">Taburetes</span>
+                <span class="category-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </span>
+              </span>
             </a>
-            <a class="category-card" href="#galeria" data-galeria-filter="comedores">
+            <a class="category-card" href="#galeria" data-galeria-filter="comedores" data-reveal>
               <img
                 src="assets/comedor-combinado.jpg"
                 alt="Juegos de comedor"
                 loading="lazy"
               />
-              <h3>Comedores</h3>
+              <span class="category-body">
+                <span class="category-name">Comedores</span>
+                <span class="category-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </span>
+              </span>
             </a>
           </div>
-          <aside class="quality-panel" aria-labelledby="calidad-title">
+
+          <aside class="quality-panel" aria-labelledby="calidad-title" data-reveal>
+            <span class="quality-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
             <div>
               <h3 id="calidad-title">Productos confiables</h3>
               <p>
@@ -274,57 +395,79 @@
         </div>
       </section>
 
-      <section class="section section-muted" id="galeria" aria-labelledby="galeria-title">
+      <section class="section" id="galeria" aria-labelledby="galeria-title">
         <div class="container">
-          <div class="section-head">
-            <h2 id="galeria-title">Galería de modelos</h2>
-            <p>Colores disponibles: lustrados y laqueados con poliuretano.</p>
+          <div class="section-head section-head-split" data-reveal>
+            <div>
+              <span class="eyebrow">Catálogo</span>
+              <h2 id="galeria-title">Galería de modelos</h2>
+            </div>
+            <p>
+              Colores disponibles: lustrados y laqueados con poliuretano. Elegí una
+              categoría y ampliá cada modelo para ver sus medidas.
+            </p>
           </div>
-          <img
-            class="colors-img"
-            src="assets/colores.png"
-            alt="Colores disponibles — lustrados y laqueados con poliuretano"
-            loading="lazy"
-          />
-          <div class="filters" role="tablist" aria-label="Filtrar por categoría">
-            <button type="button" class="filter active" data-category="all">Todos</button>
-            <button type="button" class="filter" data-category="mesas">Mesas</button>
-            <button type="button" class="filter" data-category="sillas">Sillas</button>
-            <button type="button" class="filter" data-category="taburetes">Taburetes</button>
-            <button type="button" class="filter" data-category="comedores">Comedores</button>
+
+          <div class="colors-card" data-reveal>
+            <img
+              class="colors-img"
+              src="assets/colores.png"
+              alt="Colores disponibles — lustrados y laqueados con poliuretano"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="filters" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="filter active" data-category="all" aria-pressed="true">Todos</button>
+            <button type="button" class="filter" data-category="mesas" aria-pressed="false">Mesas</button>
+            <button type="button" class="filter" data-category="sillas" aria-pressed="false">Sillas</button>
+            <button type="button" class="filter" data-category="taburetes" aria-pressed="false">Taburetes</button>
+            <button type="button" class="filter" data-category="comedores" aria-pressed="false">Comedores</button>
           </div>
           <div class="product-grid" id="product-grid"></div>
         </div>
       </section>
 
-      <section class="section" id="clientes" aria-labelledby="clientes-title">
+      <section class="section section-muted" id="clientes" aria-labelledby="clientes-title">
         <div class="container">
-          <div class="section-head">
-            <h2 id="clientes-title">Nuestros clientes</h2>
+          <div class="section-head section-head-split" data-reveal>
+            <div>
+              <span class="eyebrow">Confían en nosotros</span>
+              <h2 id="clientes-title">Nuestros clientes</h2>
+            </div>
             <p>Bares, restaurantes y locales que confían en nuestra fábrica.</p>
           </div>
+
           <div class="client-showcase" id="client-showcase"></div>
-          <h3 class="client-list-title">También confían en nosotros</h3>
+
+          <h3 class="client-list-title" data-reveal>También confían en nosotros</h3>
           <ul class="client-list" id="client-list"></ul>
         </div>
       </section>
 
-      <section class="section section-muted" id="instagram" aria-labelledby="instagram-title">
+      <section class="section section-ink" id="instagram" aria-labelledby="instagram-title">
         <div class="container instagram-block">
-          <div>
-            <h2 id="instagram-title">Instagram</h2>
+          <div class="instagram-copy" data-reveal>
+            <span class="instagram-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </span>
+            <span class="eyebrow">Redes</span>
+            <h2 id="instagram-title">Seguinos en Instagram</h2>
             <p>
-              Seguinos en
-              <a
-                href="https://www.instagram.com/muebles_mi/"
-                target="_blank"
-                rel="noopener noreferrer"
-                >@muebles_mi</a
-              >
-              para ver fotos de la fábrica y trabajos recientes.
+              Fotos de la fábrica, trabajos recientes y novedades en
+              <a href="https://www.instagram.com/muebles_mi/" target="_blank" rel="noopener noreferrer">@muebles_mi</a>.
             </p>
+            <a
+              class="btn btn-outline-light"
+              href="https://www.instagram.com/muebles_mi/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver @muebles_mi
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+            </a>
           </div>
-          <div class="instagram-embed">
+          <div class="instagram-embed" data-reveal>
             <iframe
               src="https://www.instagram.com/muebles_mi/embed"
               title="Instagram @muebles_mi — Muebles Iriarte"
@@ -337,30 +480,61 @@
 
       <section class="section" id="ubicacion" aria-labelledby="ubicacion-title">
         <div class="container">
-          <div class="section-head">
-            <h2 id="ubicacion-title">Ubicación</h2>
+          <div class="section-head section-head-split" data-reveal>
+            <div>
+              <span class="eyebrow">Visitanos</span>
+              <h2 id="ubicacion-title">Ubicación</h2>
+            </div>
             <p>Muebles Iriarte — French 64, San Fernando, Gran Buenos Aires.</p>
           </div>
+
           <div class="location-grid">
-            <div class="contact-card">
+            <div class="contact-card" data-reveal>
+              <h3>Hablemos de tu proyecto</h3>
               <ul>
                 <li>
-                  <strong>Dirección</strong>
-                  French 64, San Fernando, Gran Buenos Aires
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                  </span>
+                  <span>
+                    <strong>Dirección</strong>
+                    <span>French 64, San Fernando, Gran Buenos Aires</span>
+                  </span>
                 </li>
                 <li>
-                  <strong>Teléfono</strong>
-                  <a href="tel:+541147458407">4745-8407</a>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </span>
+                  <span>
+                    <strong>Teléfono</strong>
+                    <a href="tel:+541147458407">4745-8407</a>
+                  </span>
                 </li>
                 <li>
-                  <strong>Email</strong>
-                  <a href="mailto:info@mesasysillasparabar.com.ar"
-                    >info@mesasysillasparabar.com.ar</a
-                  >
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <span>
+                    <strong>Email</strong>
+                    <a href="mailto:info@mesasysillasparabar.com.ar">info@mesasysillasparabar.com.ar</a>
+                  </span>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                  </span>
+                  <span>
+                    <strong>Instagram</strong>
+                    <a href="https://www.instagram.com/muebles_mi/" target="_blank" rel="noopener noreferrer">@muebles_mi</a>
+                  </span>
                 </li>
               </ul>
+              <a class="btn btn-gold contact-cta" href="tel:+541147458407">
+                Llamar ahora
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </a>
             </div>
-            <div class="map-wrap">
+            <div class="map-wrap" data-reveal>
               <iframe
                 title="Mapa de ubicación — Muebles Iriarte, French 64 San Fernando"
                 loading="lazy"
@@ -374,32 +548,62 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p class="footer-brand">
-          © <span id="year"></span> Muebles Iriarte · Mesas y sillas para bar · San Fernando
-        </p>
-        <div class="footer-links">
-          <a
-            href="http://qr.afip.gob.ar/?qr=Es9syqezP0vWEjLIopiA3g,,"
-            target="_blank"
-            rel="noopener noreferrer"
-            >Data fiscal AFIP</a
-          >
-          <p class="footer-credit">
-            ¿Necesitás una web, app o sistema para tu negocio?
-            <a
-              href="https://wa.me/5491151562524?text=Hola%20Jordan%2C%20vi%20la%20web%20de%20Muebles%20Iriarte%20y%20me%20interesa%20saber%20m%C3%A1s."
-              target="_blank"
-              rel="noopener noreferrer"
-              >Jordan Zagatti · WhatsApp</a
-            >
+      <div class="container footer-grid">
+        <div class="footer-brand-block">
+          <p class="footer-brand-name">Muebles Iriarte</p>
+          <p class="footer-tagline">
+            Mesas, sillas y taburetes para bares, restaurantes, comedores y
+            hogares. Fábrica en San Fernando desde 1950.
+          </p>
+          <p class="footer-copy">
+            © <span id="year"></span> Muebles Iriarte · San Fernando
           </p>
         </div>
+        <nav class="footer-col" aria-label="Navegación del pie">
+          <h4>Secciones</h4>
+          <ul>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#clientes">Clientes</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="tel:+541147458407">4745-8407</a>
+          <a href="mailto:info@mesasysillasparabar.com.ar">info@mesasysillasparabar.com.ar</a>
+          <a href="https://www.instagram.com/muebles_mi/" target="_blank" rel="noopener noreferrer">@muebles_mi</a>
+          <a href="https://www.google.com/maps?q=French+64,+San+Fernando,+Buenos+Aires,+Argentina" target="_blank" rel="noopener noreferrer">French 64, San Fernando</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <a
+          href="http://qr.afip.gob.ar/?qr=Es9syqezP0vWEjLIopiA3g,,"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Data fiscal AFIP</a
+        >
+        <p class="footer-credit">
+          ¿Necesitás una web, app o sistema para tu negocio?
+          <a
+            href="https://wa.me/5491151562524?text=Hola%20Jordan%2C%20vi%20la%20web%20de%20Muebles%20Iriarte%20y%20me%20interesa%20saber%20m%C3%A1s."
+            target="_blank"
+            rel="noopener noreferrer"
+            >Jordan Zagatti · WhatsApp</a
+          >
+        </p>
       </div>
     </footer>
 
+    <a class="to-top" href="#inicio" aria-label="Volver al inicio">
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+    </a>
+
     <dialog class="lightbox" id="lightbox" aria-label="Ampliar imagen del producto">
-      <button type="button" class="lightbox-close" aria-label="Cerrar">×</button>
+      <button type="button" class="lightbox-close" aria-label="Cerrar">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
       <figure>
         <img src="" alt="" id="lightbox-img" />
         <figcaption id="lightbox-caption"></figcaption>
