@@ -343,8 +343,7 @@ a:hover {
 }
 
 .topbar-links a[href^="mailto:"] {
-  text-transform: none;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.05em;
 }
 
 .topbar-links a:hover {
